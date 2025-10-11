@@ -14,4 +14,9 @@ const team = [
 		name: "Dan Abramov",
 		quote: "Make it work. Make it right. Make it fast.",
 	},
+	{
+		github: "https://github.com/suravika5707",
+		name : "Suravi",
+		quote : "Be good, Do good",
+	}
 ];
