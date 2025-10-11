@@ -12,7 +12,7 @@ const team = [
 	{
 		github: "https://github.com/gaearon",
 		name: "Dan Abramov",
-		quote: "Make it work. on Make it right. Make it fast.",
+	  quote: "Make it work. oh Make it right. Make it fast.",
 	},
 	{
 		github: "https://github.com/suravika5707",
